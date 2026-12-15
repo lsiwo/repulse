@@ -1,3 +1,12 @@
 # Re:Pulse — Re:Born Music
+0.2.0 Alpha · Android 8+ · Java 17
 
-Android music player with local playback, themes, optional Re:Sonance DSP and service connections. Alpha 0.2.0. Source import in progress; see Actions for build results.
+Native local music player with six themes, artwork, queue, sleep timer, optional Re:Sonance-inspired DSP (off by default), and service links.
+
+## APK
+Actions → RePulse Android build → successful run → Artifacts. Debug signed APK and checksum. Debug certificates may change between runners; use a permanent signing key for stable updates and OAuth.
+
+## Accounts
+VK and Yandex sign-in is performed in their official clients or websites. This does not grant Re:Pulse access to their catalogs. YouTube read-only playlist OAuth requires Google Cloud project, YouTube Data API v3 enabled, an Android OAuth client for io.reborn.repulse with SHA-1 of the installed APK, and consent screen/test users. No passwords or tokens are stored by Re:Pulse. Official clients handle restricted playback. No private API extraction.
+
+Re:Sonance Core is a basic session-local EQ/BassBoost, not the original neural engine. OFF releases internal effects. Alpha source, runtime and OAuth not yet verified.
